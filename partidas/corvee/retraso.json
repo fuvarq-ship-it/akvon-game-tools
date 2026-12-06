@@ -19,23 +19,23 @@
   "buttons": [
     {
       "delta": -1,
-      "label": "−1 · Éxito por 3 o más"
+      "label": "−1 · Éxito por 3+ (completado)"
     },
     {
       "delta": 0,
-      "label": "0 · Éxito por 0–2"
+      "label": "0 · Éxito por 0–2 (completado)"
+    },
+    {
+      "delta": 0,
+      "label": "0 · Fallo por 1–2 (pendiente)"
     },
     {
       "delta": 1,
-      "label": "+1 · Fallo por 1–2"
+      "label": "+1 · Fallo por 3–5 (pendiente)"
     },
     {
       "delta": 2,
-      "label": "+2 · Fallo por 3–5 (o coste)"
-    },
-    {
-      "delta": 2,
-      "label": "+2 · Fallo por 6+ (peligro)"
+      "label": "+2 · Fallo por 6+ (peligro; pendiente)"
     }
   ]
 }

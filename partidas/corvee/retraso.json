@@ -1,0 +1,19 @@
+{
+  "id": "corvee-retraso",
+  "title": "Kestrel · Retraso",
+  "initial": -3,
+  "minimum": -3,
+  "thresholds": [
+    {
+      "max": 0,
+      "label": "Antes de la Nairobi"
+    },
+    {
+      "max": 1,
+      "label": "Llegada durante los trabajos"
+    },
+    {
+      "label": "Presencia militar"
+    }
+  ]
+}

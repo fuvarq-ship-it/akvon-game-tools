@@ -1,0 +1,60 @@
+{
+  "id": "corvee-objetivos",
+  "title": "Kestrel · Reactivación",
+  "states": [
+    "Inactivo",
+    "En reparación",
+    "Operativo",
+    "Completado"
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "name": "Gestión térmica",
+      "state": 0,
+      "responsible": "",
+      "tn": 13,
+      "details": "Refrigerante, bombas, válvulas, intercambiadores y radiadores."
+    },
+    {
+      "id": "2",
+      "name": "Reactor de fusión",
+      "state": 0,
+      "responsible": "",
+      "tn": 13,
+      "details": "Combustible, vacío, alimentación, confinamiento y arranque en frío."
+    },
+    {
+      "id": "3",
+      "name": "Distribución eléctrica",
+      "state": 2,
+      "responsible": "",
+      "tn": 13,
+      "details": "Convertidores, buses, cuadros, protecciones y cableado."
+    },
+    {
+      "id": "4",
+      "name": "Soporte vital",
+      "state": 0,
+      "responsible": "",
+      "tn": 13,
+      "details": "Filtros, circulación, mezcla, presión y estanqueidad."
+    },
+    {
+      "id": "5",
+      "name": "Antena exterior",
+      "state": 0,
+      "responsible": "",
+      "tn": 13,
+      "details": "EVA: soporte, anclajes, alimentación, datos y orientación."
+    },
+    {
+      "id": "6",
+      "name": "Control, sensores y comunicaciones",
+      "state": 0,
+      "responsible": "",
+      "tn": 13,
+      "details": "Ordenador, sensores, comunicaciones, protocolos y calibración."
+    }
+  ]
+}
